@@ -1,9 +1,3 @@
-
-
-
-
-
-
 # Task 1
 # Values are dictionaries containing: name, scores, attendance
 students = {
