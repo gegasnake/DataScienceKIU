@@ -143,5 +143,7 @@ A full data analysis pipeline using **NumPy only** — simulating 100 users’ f
 2. Ensure Python ≥ 3.9 and NumPy ≥ 1.24.3 are installed.  
 3. Run the file:
    ```bash
-   python Project1_Gega_Tvaradze.py
-```
+   python task1.py
+   python task2.py
+   python task3.py
+   
