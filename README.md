@@ -1,149 +1,191 @@
-# 🧮 Project 1: Python & NumPy Fundamentals
-
-**Course:** Introduction to Data Science with Python  
-**Program:** Computer Science — Kutaisi International University  
-**Student:** Gega Tvaradze  
-**Date:** October 2025  
-**Honor Code:** *I certify that this work is my own and I have not plagiarized.*
-
----
+# 🧮 Python Pandas Data Manipulation — Gega Tvaradze
 
 ## 📘 Project Overview
 
-This project demonstrates proficiency in **Python** and **NumPy** for data manipulation, computation, and analysis.  
-It consists of three core tasks, each progressively building toward a real-world data analysis problem.
+This project focuses on **data cleaning, transformation, integration, and analysis** using the **Pandas** library.  
+It simulates real-world data science tasks where messy datasets must be systematically cleaned, merged, and analyzed to produce actionable insights.
 
-| Task | Title | Focus Area | Weight |
-|------|--------|-------------|--------|
-| 1 | Python Data Structures & Control Flow | Core Python (dicts, loops, functions) | 2% |
-| 2 | NumPy Arrays & Operations | Array creation, indexing, statistics | 2% |
-| 3 | Applied Data Analysis | Real-world simulation & analysis | 2% |
-
-**Total Project Weight:** 6% of Final Grade  
-**Due Date:** End of Week 4 (Sunday, 23:59 GT)
+The project works with synthetic **e-commerce data** generated via a Python script and explores all key stages of the data preparation process — from identifying quality issues to building analytical reports.
 
 ---
 
-## 🧩 Task Summaries
+## 🎯 Learning Objectives
 
-### **Task 1: Python Data Structures & Control Flow**
-A student performance analysis system built using pure Python.
+Upon completing this project, you will be able to:
 
-**Key Features**
-- `students` dictionary structure storing names, scores, and attendance.
-- Functions for:
-  - Calculating averages and assigning grades.
-  - Determining pass/fail eligibility.
-  - Ranking top performers.
-  - Generating class reports and grade distributions.
-- Outputs:  
-  - Course summary  
-  - Top 5 students with grades  
-  - Failed students with reasons  
-  - Grade count summary
+- Import and explore datasets using Pandas  
+- Detect and handle data quality issues (missing values, duplicates, inconsistent types)  
+- Perform data cleaning and transformation operations  
+- Merge and integrate multiple datasets  
+- Engineer new analytical features  
+- Conduct exploratory and advanced statistical analysis using groupby and pivot tables  
+- Document and validate all cleaning and analytical steps  
 
 ---
 
-### **Task 2: NumPy Arrays & Operations**
-Comprehensive exercises demonstrating mastery of NumPy fundamentals.
+## 📂 Project Structure
 
-**Highlights**
-- **Array Creation:**  
-  - Temperature dataset (365×5)  
-  - Sales matrix (12×4)  
-  - Identity and evenly spaced arrays  
-- **Indexing & Slicing:**  
-  - Extract months, quarters, weekends, and specific indices  
-- **Boolean & Fancy Indexing:**  
-  - Hot/cold day detection, comfortable day masks, replacements  
-- **Mathematical Analysis:**  
-  - Mean, median, std, correlation, percentiles, moving averages  
-- **Sales Analytics:**  
-  - Category totals, averages, best month/category discovery
-
----
-
-### **Task 3: Applied Data Analysis — Fitness Tracking Simulation**
-A full data analysis pipeline using **NumPy only** — simulating 100 users’ fitness activity over 90 days.
-
-**Dataset**
-- Shape: `(100, 90, 4)` → users × days × metrics  
-- Metrics:  
-  - Daily steps (2000–15000)  
-  - Calories (1500–3500)  
-  - Active minutes (20–180)  
-  - Average heart rate (60–120)
-
-**Data Preparation**
-- Introduced 5% missing values (equipment failure).  
-- Added 2% outliers with extreme values.  
-- Created metadata array for users: `[user_id, age (18–70), gender (0/1)]`.
-
-**Data Cleaning**
-- Implemented:
-  - `handle_missing(data)` → fills NaN with column mean.  
-  - `remove_outliers(data, metric_index)` → uses IQR to detect outliers and replace with median.
-- Cleaning pipeline ensures no NaNs remain.
-
-**Analysis Performed**
-- **User Behavior Patterns:**  
-  Average metrics, top 10 active users, consistency ranking, activity-level classification.
-- **Temporal Trends:**  
-  Weekly averages, 7-day rolling means, linear trend detection, month-over-month growth.
-- **Correlations & Insights:**  
-  4×4 correlation matrix, age/activity relationship, gender comparison, and weighted health score.
-- **Goal Achievement:**  
-  Computed daily goal success rates (steps≥8000, calories≥2000, minutes≥60)  
-  → Identified users meeting all goals ≥80% of days.
+```
+python_pandas_data_manipulation_Gega_Tvaradze/
+│
+├── customers.csv
+├── products.csv
+├── transactions.csv
+│
+├── generate_project2_data.py      # Script to generate datasets
+│
+├── Project2_Pandas.pdf            # Project specification document
+│
+├── Task1.py                       # Task 1: Fundamentals & Exploration
+├── Task2.py                       # Task 2: Data Cleaning & Quality Control
+├── Task3.py                       # Task 3: Advanced Transformation & Integration
+│
+├── clean_customers.csv
+├── clean_products.csv
+├── clean_transactions.csv
+│
+├── complete_transactions.csv
+│
+└── analysis_outputs/              # (Optional) Folder for CSV outputs from Task 3
+```
 
 ---
 
-## 📊 Results Summary
+## 🧩 Datasets Overview
 
-| Category | Key Insight |
-|-----------|--------------|
-| Average daily steps | ≈ 8,000–9,000 |
-| Correlation (steps vs active minutes) | Strong positive |
-| Age vs activity | Mild negative correlation |
-| Gender comparison | Slightly higher male average steps |
-| Consistent achievers | ~15–20 users meet all goals ≥80% days |
-| Trend | Moderate increase in population-wide activity over 90 days |
+All datasets are generated using the provided script:
 
----
+```bash
+python generate_project2_data.py
+```
 
-## 🧠 Key Insights
-
-- 7-day moving averages reveal cyclical weekly patterns (likely weekday/weekend effects).  
-- Active minutes and calories are tightly linked with daily steps.  
-- Heart rate shows weaker correlation due to physiological variation.  
-- Older users are slightly less active overall.  
-- A “Health Score” combining z-scored metrics offers a good holistic measure.
+This creates:
+- `customers.csv` → Customer demographics & registration info  
+- `products.csv` → Product catalog with price, category, and stock  
+- `transactions.csv` → Sales transactions with customer and product references  
 
 ---
 
-## 💡 Recommendations
+## 🧠 Task 1 — Pandas Fundamentals & Exploration (2%)
 
-### **For Users**
-- Maintain steady habits instead of spikes in activity.  
-- Focus on meeting at least two metrics daily to improve consistency.  
+### Objective:
+Load and explore all datasets to understand their structure and identify data quality issues.
 
-### **For the Company**
-- Implement in-app weekly summaries with visualized trends.  
-- Introduce streak rewards and dynamic daily goals to boost engagement.  
+### Steps:
+1. Load the three CSV files into Pandas DataFrames  
+2. Display sample rows, column names, data types, and shapes  
+3. Generate statistical summaries  
+4. Identify missing values, duplicates, and formatting inconsistencies  
 
-### **For Marketing**
-- Target medium-level users (25–75th percentile) with activity challenges.  
-- Re-engage low-activity users using simplified mini-goals and motivational nudges.  
+### Key Outputs:
+- Customer distribution by country  
+- Age distribution statistics  
+- Monthly registration patterns  
 
 ---
 
-## ⚙️ Instructions to Run
+## 🧹 Task 2 — Data Cleaning & Quality Control (2%)
 
-1. Clone the repository or download the project folder.  
-2. Ensure Python ≥ 3.9 and NumPy ≥ 1.24.3 are installed.  
-3. Run the file:
-   ```bash
-   python task1.py
-   python task2.py
-   python task3.py
-   
+### Objective:
+Systematically detect and fix data quality issues across all datasets.
+
+### Steps:
+- **Handle Missing Values:**
+  - Drop missing emails  
+  - Fill missing product prices with median of their category  
+  - Fill missing quantities with mode  
+
+- **Remove Duplicates:**
+  - Identify and remove exact duplicates from all datasets  
+
+- **Fix Data Types:**
+  - Convert `age`, `price`, and `quantity` to numeric  
+  - Convert `registration_date` and `transaction_date` to datetime  
+
+- **Standardize Values:**
+  - Normalize country names (`US`, `USA` → `United States`)  
+  - Strip whitespace and lowercase emails  
+  - Harmonize category names (`books`, `Home`, etc.)  
+
+- **Handle Outliers:**
+  - Correct negative prices  
+  - Cap unrealistic stock levels (>500)  
+  - Remove invalid `customer_id` or future-dated transactions  
+
+### Outputs:
+✅ `clean_customers.csv`  
+✅ `clean_products.csv`  
+✅ `clean_transactions.csv`  
+
+---
+
+## 🔗 Task 3 — Advanced Transformation & Integration (2%)
+
+### Part A: Data Integration
+Merge the cleaned datasets into a **complete transaction view**:
+
+- Merge `transactions` → `customers` (on `customer_id`)  
+- Merge → `products` (on `product_id`)  
+- Validate and ensure no unmatched records remain  
+- Save as `complete_transactions.csv`
+
+---
+
+### Part B: Feature Engineering
+
+New analytical columns created:
+
+| Feature | Description |
+|----------|-------------|
+| `total_amount` | Total transaction value (`price × quantity`) |
+| `discount` | 10% discount applied if `quantity > 3` |
+| `final_amount` | Net revenue after discount |
+| `transaction_month`, `transaction_day_of_week` | Extracted from `transaction_date` |
+| `customer_segment` | Based on total spending (`Low`, `Medium`, `High`) |
+| `age_group` | Categorical grouping: 18–30, 31–45, 46–60, 61+ |
+| `is_weekend` | Boolean flag for weekend transactions |
+
+---
+
+### Part C: Advanced Analysis
+
+Performed in `Task3.py` using `groupby`, `agg`, and `pivot_table`:
+
+#### Revenue Analysis:
+- Total revenue by product category  
+- Monthly revenue trend (growth/decline)  
+- Top 5 countries by total revenue  
+- Average transaction value by payment method  
+
+#### Customer Behavior:
+- Top 10 customers by number of purchases  
+- Average spending by age group  
+- Most popular product category by country  
+- Weekend vs. weekday patterns  
+
+#### Product Performance:
+- Top 10 products by revenue  
+- Top 10 products by quantity sold  
+- Highest average transaction value by category  
+- Identification of slow-moving products (low sales)  
+
+#### Summary Tables:
+- Pivot: `category` vs `country` (total revenue)  
+- Cross-tab: `age_group` × `customer_segment`  
+- Multi-dimensional summary using multiple aggregations  
+
+---
+
+## 🧾 Deliverables
+
+- `clean_customers.csv`, `clean_products.csv`, `clean_transactions.csv`  
+- `complete_transactions.csv`, `enhanced_transactions.csv`  
+- `README.md` (this file)  
+
+---
+
+## 🧑‍💻 Author
+
+**Gega Tvaradze**  
+Computer Science Program, Kutaisi International University  
+Course: *Introduction to Data Science with Python*  
