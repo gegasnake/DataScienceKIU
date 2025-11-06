@@ -1,0 +1,3 @@
+is_weekend,transactions,total_revenue,avg_value
+False,316,168732.97,533.97
+True,124,71217.16,574.33

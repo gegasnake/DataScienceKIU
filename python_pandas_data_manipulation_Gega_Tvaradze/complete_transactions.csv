@@ -1,0 +1,441 @@
+transaction_id,customer_id,product_id,quantity,transaction_date,payment_method,name,email,registration_date,country,age,product_name,category,price,stock
+T001,C178,P002,1.0,2024-01-01,Credit Card,Michael Wilson,isabella.taylor177@email.com,2024-11-20,United Kingdom,50.0,Science Book,Books,34.88,500
+T003,C124,P011,1.0,2024-01-02,Credit Card,Ava Rodriguez,sophia.rodriguez123@email.com,2024-08-13,Canada,50.0,Smartphone,Electronics,273.17,100
+T005,C161,P026,1.0,2024-01-03,Credit Card,Amelia Jones,lucas.white160@email.com,2024-10-20,Spain,75.0,Cookbook,Books,226.75,95
+T006,C189,P045,4.0,2024-01-04,Bank Transfer,John Anderson,logan.jones188@email.com,2024-12-10,Spain,67.0,Fantasy Book,Books,256.54,500
+T007,C179,P044,3.0,2024-01-05,Credit Card,Abigail Jackson,liam.moore178@email.com,2024-11-22,United Kingdom,26.0,Camera,Electronics,17.5,18
+T008,C171,P005,2.0,2024-01-06,Credit Card,Olivia Williams,michael.martinez170@email.com,2024-11-07,Germany,19.0,Running Shoes,Sports,339.29,50
+T009,C101,P006,1.0,2024-01-06,Credit Card,William Jones,william.rodriguez100@email.com,2024-07-02,United Kingdom,50.0,Travel Guide,Books,116.11,62
+T010,C012,P026,5.0,2024-01-07,Credit Card,James White,mia.lopez11@email.com,2024-01-21,Australia,53.0,Cookbook,Books,226.75,95
+T011,C067,P004,2.0,2024-01-08,Bank Transfer,Ava Jones,mason.lee66@email.com,2024-05-01,France,28.0,Smartphone,Electronics,56.05,86
+T012,C065,P019,2.0,2024-01-09,Bank Transfer,Charlotte Jackson,lucas.jackson64@email.com,2024-04-27,United Kingdom,41.0,Tablet,Electronics,30.12,62
+T013,C161,P020,1.0,2024-01-09,PayPal,Amelia Jones,lucas.white160@email.com,2024-10-20,Spain,75.0,Yoga Mat,Sports,222.43,57
+T014,C168,P033,2.0,2024-01-10,Bank Transfer,Lucas Taylor,emily.miller167@email.com,2024-11-02,France,64.0,Shoes,Clothing,87.74,85
+T015,C074,P020,5.0,2024-01-11,CREDIT CARD,Noah Gonzalez,emma.jones73@email.com,2024-05-13,Italy,52.0,Yoga Mat,Sports,222.43,57
+T016,C043,P049,2.0,2024-01-11,PayPal,Abigail Lee,mason.martin42@email.com,2024-03-18,Netherlands,69.0,Scarf,Clothing,297.03,90
+T017,C044,P012,5.0,2024-01-12,PayPal,Michael Martin,evelyn.lee43@email.com,2024-03-19,Japan,66.0,Picture Frame,Home,265.9,52
+T018,C029,P047,1.0,2024-01-13,PayPal,Harper Martinez,william.garcia28@email.com,2024-02-21,Canada,45.0,Fiction Novel,Books,311.77,79
+T019,C141,P001,3.0,2024-01-14,Credit Card,James Miller,logan.williams140@email.com,2024-09-13,Netherlands,54.0,Speaker,Electronics,353.96,15
+T020,C012,P026,2.0,2024-01-14,Bank Transfer,James White,mia.lopez11@email.com,2024-01-21,Australia,53.0,Cookbook,Books,226.75,95
+T021,C095,P014,3.0,2024-01-15,Credit Card,Sophia Lopez,alexander.williams94@email.com,2024-06-21,Canada,37.0,Biography,Books,234.06,5
+T022,C046,P038,5.0,2024-01-16,PayPal,Harper Davis,abigail.white45@email.com,2024-03-23,Italy,18.0,Dress,Clothing,18.41,89
+T023,C130,P037,2.0,2024-01-17,CREDIT CARD,Charlotte Miller,isabella.anderson129@email.com,2024-08-24,Canada,66.0,Mouse,Electronics,56.05,75
+T024,C035,P011,4.0,2024-01-17,Credit Card,Isabella Williams,liam.lopez34@email.com,2024-03-03,Canada,47.0,Smartphone,Electronics,273.17,100
+T025,C081,P036,3.0,2024-01-18,Bank Transfer,Liam Brown,oliver.lopez80@email.com,2024-05-26,Canada,63.0,Keyboard,Electronics,29.96,61
+T026,C090,P013,2.0,2024-01-19,Bank Transfer,William Lopez,harper.lee89@email.com,2024-06-12,Germany,21.0,Laptop,Electronics,143.06,4
+T027,C008,P043,3.0,2024-01-20,PayPal,John Williams,ava.davis7@email.com,2024-01-13,Canada,33.0,Travel Guide,Books,32.2,94
+T028,C093,P003,2.0,2024-01-20,Credit Card,Evelyn Hernandez,logan.smith92@email.com,2024-06-17,Italy,38.0,Sweater,Clothing,23.53,97
+T029,C154,P033,1.0,2024-01-21,Credit Card,Emma Garcia,isabella.thomas153@email.com,2024-10-07,Australia,50.0,Shoes,Clothing,87.74,85
+T030,C090,P006,3.0,2024-01-22,Bank Transfer,William Lopez,harper.lee89@email.com,2024-06-12,Germany,21.0,Travel Guide,Books,116.11,62
+T032,C115,P010,4.0,2024-01-23,Credit Card,Liam Smith,mason.white114@email.com,2024-07-28,United States,25.0,Picture Frame,Home,265.9,53
+T033,C105,P005,5.0,2024-01-24,Credit Card,Evelyn Wilson,oliver.gonzalez104@email.com,2024-07-09,Australia,39.0,Running Shoes,Sports,339.29,50
+T034,C135,P023,2.0,2024-01-25,Bank Transfer,Emily Johnson,ethan.martin134@email.com,2024-09-02,United Kingdom,46.0,Blanket,Home,419.63,8
+T035,C196,P010,3.0,2024-01-25,PayPal,Mia Martinez,sophia.lopez195@email.com,2024-12-23,Australia,53.0,Picture Frame,Home,265.9,53
+T036,C058,P044,5.0,2024-01-26,PayPal,Logan Thomas,isabella.lopez57@email.com,2024-04-14,Spain,33.0,Camera,Electronics,17.5,18
+T037,C114,P002,3.0,2024-01-27,Credit Card,Ava Williams,harper.thompson113@email.com,2024-07-26,Germany,71.0,Science Book,Books,34.88,500
+T038,C075,P013,2.0,2024-01-28,PayPal,Evelyn Anderson,michael.garcia74@email.com,2024-05-15,Australia,65.0,Laptop,Electronics,143.06,4
+T039,C157,P040,4.0,2024-01-28,Bank Transfer,Ethan Martinez,noah.jackson156@email.com,2024-10-13,United States,42.0,Cookbook,Books,179.69,93
+T040,C120,P002,2.0,2024-01-29,Bank Transfer,Logan Johnson,emily.jones119@email.com,2024-08-06,Japan,47.0,Science Book,Books,34.88,500
+T041,C164,P020,4.0,2024-01-30,PayPal,Mason Moore,evelyn.williams163@email.com,2024-10-25,France,63.0,Yoga Mat,Sports,222.43,57
+T042,C021,P001,5.0,2024-01-30,PayPal,Liam Brown,logan.lee20@email.com,2024-02-06,Italy,58.0,Speaker,Electronics,353.96,15
+T043,C164,P037,1.0,2024-01-31,Credit Card,Mason Moore,evelyn.williams163@email.com,2024-10-25,France,63.0,Mouse,Electronics,56.05,75
+T044,C138,P009,5.0,2024-02-01,PayPal,Emma Gonzalez,harper.white137@email.com,2024-09-08,Italy,23.0,Fantasy Book,Books,132.62,41
+T045,C101,P017,2.0,2024-02-02,Credit Card,William Jones,william.rodriguez100@email.com,2024-07-02,United Kingdom,50.0,Mirror,Home,77.79,15
+T048,C177,P015,2.0,2024-02-04,Bank Transfer,Emma Martin,oliver.thomas176@email.com,2024-11-18,United States,57.0,Biography,Books,35.32,93
+T049,C099,P024,4.0,2024-02-05,Bank Transfer,Michael Thomas,michael.miller98@email.com,2024-06-28,Japan,20.0,Camera,Electronics,347.36,0
+T050,C036,P038,2.0,2024-02-05,Bank Transfer,Ava Brown,mia.gonzalez35@email.com,2024-03-05,Italy,59.0,Dress,Clothing,18.41,89
+T051,C096,P035,3.0,2024-02-06,PayPal,Isabella Davis,emily.brown95@email.com,2024-06-23,Netherlands,73.0,Biography,Books,54.98,46
+T053,C151,P031,2.0,2024-02-08,PayPal,Olivia Wilson,james.gonzalez150@email.com,2024-10-02,Germany,38.0,Jacket,Clothing,367.72,66
+T054,C190,P049,3.0,2024-02-08,Bank Transfer,Evelyn Jackson,abigail.garcia189@email.com,2024-12-12,Canada,42.0,Scarf,Clothing,297.03,90
+T056,C012,P044,5.0,2024-02-10,Credit Card,James White,mia.lopez11@email.com,2024-01-21,Australia,53.0,Camera,Electronics,17.5,18
+T057,C113,P050,2.0,2024-02-10,PayPal,Sophia Davis,lucas.lee112@email.com,2024-07-24,Italy,68.0,Fiction Novel,Books,402.47,5987
+T058,C183,P014,3.0,2024-02-11,PayPal,Alexander Hernandez,ethan.thompson182@email.com,2024-11-29,United States,56.0,Biography,Books,234.06,5
+T059,C013,P011,3.0,2024-02-12,Bank Transfer,Logan White,noah.gonzalez12@email.com,2024-01-23,Australia,36.0,Smartphone,Electronics,273.17,100
+T060,C023,P009,4.0,2024-02-13,PayPal,Sophia Lopez,alexander.white22@email.com,2024-02-10,Netherlands,57.0,Fantasy Book,Books,132.62,41
+T061,C099,P034,5.0,2024-02-13,Credit Card,Michael Thomas,michael.miller98@email.com,2024-06-28,Japan,20.0,Vase,Home,17.05,77
+T062,C105,P012,1.0,2024-02-14,Credit Card,Evelyn Wilson,oliver.gonzalez104@email.com,2024-07-09,Australia,39.0,Picture Frame,Home,265.9,52
+T063,C030,P035,5.0,2024-02-15,Bank Transfer,Logan Martin,olivia.miller29@email.com,2024-02-23,France,74.0,Biography,Books,54.98,46
+T064,C017,P035,5.0,2024-02-16,Credit Card,John Garcia,lucas.taylor16@email.com,2024-01-30,United Kingdom,37.0,Biography,Books,54.98,46
+T065,C113,P001,4.0,2024-02-16,PayPal,Sophia Davis,lucas.lee112@email.com,2024-07-24,Italy,68.0,Speaker,Electronics,353.96,15
+T066,C062,P040,1.0,2024-02-17,Credit Card,Ava Moore,charlotte.thomas61@email.com,2024-04-21,Spain,71.0,Cookbook,Books,179.69,93
+T067,C084,P022,4.0,2024-02-18,Bank Transfer,John Rodriguez,mia.anderson83@email.com,2024-06-01,United States,71.0,Running Shoes,Sports,100.32,61
+T068,C112,P029,1.0,2024-02-19,PayPal,Lucas Anderson,amelia.martin111@email.com,2024-07-22,Germany,62.0,Plant Pot,Home,477.88,63
+T069,C086,P008,2.0,2024-02-19,Bank Transfer,Lucas Brown,charlotte.taylor85@email.com,2024-06-04,Australia,33.0,Cookbook,Books,299.51,85
+T070,C141,P011,1.0,2024-02-20,PayPal,James Miller,logan.williams140@email.com,2024-09-13,Netherlands,54.0,Smartphone,Electronics,273.17,100
+T071,C187,P041,4.0,2024-02-21,Credit Card,Isabella Anderson,mason.williams186@email.com,2024-12-07,Italy,43.0,T-Shirt,Clothing,328.39,9
+T072,C019,P037,5.0,2024-02-21,Bank Transfer,Liam Rodriguez,mason.jackson18@email.com,2024-02-03,Spain,24.0,Mouse,Electronics,56.05,75
+T073,C177,P014,1.0,2024-02-22,Bank Transfer,Emma Martin,oliver.thomas176@email.com,2024-11-18,United States,57.0,Biography,Books,234.06,5
+T074,C100,P030,1.0,2024-02-23,PayPal,Michael Moore,sophia.davis99@email.com,2024-06-30,Australia,34.0,Dress,Clothing,281.63,21
+T075,C140,P035,3.0,2024-02-24,Bank Transfer,Sophia Davis,evelyn.johnson139@email.com,2024-09-11,France,58.0,Biography,Books,54.98,46
+T076,C189,P021,5.0,2024-02-24,PayPal,John Anderson,logan.jones188@email.com,2024-12-10,Spain,67.0,Poetry Collection,Books,48.44,100
+T077,C147,P037,2.0,2024-02-25,PayPal,Harper Brown,michael.rodriguez146@email.com,2024-09-24,Japan,48.0,Mouse,Electronics,56.05,75
+T078,C076,P005,4.0,2024-02-26,PayPal,Lucas Rodriguez,sophia.miller75@email.com,2024-05-17,Netherlands,42.0,Running Shoes,Sports,339.29,50
+T080,C199,P014,2.0,2024-02-27,Credit Card,Isabella Martin,james.anderson198@email.com,2024-12-29,United Kingdom,18.0,Biography,Books,234.06,5
+T081,C028,P026,1.0,2024-02-28,PayPal,Noah Williams,sophia.jones27@email.com,2024-02-19,Germany,28.0,Cookbook,Books,226.75,95
+T082,C128,P004,1.0,2024-02-29,Bank Transfer,Mason Thomas,ava.gonzalez127@email.com,2024-08-20,Italy,21.0,Smartphone,Electronics,56.05,86
+T083,C052,P025,5.0,2024-02-29,Credit Card,Emma Davis,sophia.garcia51@email.com,2024-04-03,United States,72.0,Fiction Novel,Books,94.91,0
+T084,C083,P045,1.0,2024-03-01,Bank Transfer,Olivia Anderson,liam.wilson82@email.com,2024-05-30,Australia,19.0,Fantasy Book,Books,256.54,500
+T086,C144,P025,1.0,2024-03-03,PayPal,Olivia Rodriguez,emily.garcia143@email.com,2024-09-19,Canada,66.0,Fiction Novel,Books,94.91,0
+T087,C117,P018,4.0,2024-03-03,Credit Card,Ava Jackson,logan.johnson116@email.com,2024-07-31,Netherlands,44.0,Smartphone,Electronics,488.17,29
+T088,C069,P040,4.0,2024-03-04,Credit Card,Michael Johnson,logan.white68@email.com,2024-05-04,Canada,25.0,Cookbook,Books,179.69,93
+T089,C099,P008,2.0,2024-03-05,Bank Transfer,Michael Thomas,michael.miller98@email.com,2024-06-28,Japan,20.0,Cookbook,Books,299.51,85
+T090,C140,P039,2.0,2024-03-06,Bank Transfer,Sophia Davis,evelyn.johnson139@email.com,2024-09-11,France,58.0,Candle,Home,250.89,38
+T091,C025,P040,5.0,2024-03-06,PayPal,Oliver Johnson,john.johnson24@email.com,2024-02-14,Japan,35.0,Cookbook,Books,179.69,93
+T092,C180,P014,5.0,2024-03-07,Credit Card,Mason Taylor,mia.jackson179@email.com,2024-11-24,Spain,60.0,Biography,Books,234.06,5
+T093,C123,P032,5.0,2024-03-08,Credit Card,Michael Taylor,michael.davis122@email.com,2024-08-11,Germany,64.0,Lamp,Home,131.39,15
+T094,C053,P038,3.0,2024-03-09,Credit Card,Emma Hernandez,william.miller52@email.com,2024-04-05,France,26.0,Dress,Clothing,18.41,89
+T095,C151,P033,4.0,2024-03-09,PayPal,Olivia Wilson,james.gonzalez150@email.com,2024-10-02,Germany,38.0,Shoes,Clothing,87.74,85
+T096,C144,P023,3.0,2024-03-10,PayPal,Olivia Rodriguez,emily.garcia143@email.com,2024-09-19,Canada,66.0,Blanket,Home,419.63,8
+T097,C057,P015,5.0,2024-03-11,PayPal,Liam Miller,oliver.hernandez56@email.com,2024-04-12,United Kingdom,65.0,Biography,Books,35.32,93
+T098,C039,P033,2.0,2024-03-11,PayPal,Mia Garcia,ethan.thomas38@email.com,2024-03-10,United Kingdom,33.0,Shoes,Clothing,87.74,85
+T099,C109,P025,1.0,2024-03-12,PayPal,Isabella Gonzalez,noah.taylor108@email.com,2024-07-17,Spain,47.0,Fiction Novel,Books,94.91,0
+T100,C181,P017,4.0,2025-01-01,Bank Transfer,Liam Rodriguez,noah.martin180@email.com,2024-11-26,Canada,71.0,Mirror,Home,77.79,15
+T101,C042,P033,4.0,2024-03-14,Credit Card,Oliver White,harper.jackson41@email.com,2024-03-16,United Kingdom,74.0,Shoes,Clothing,87.74,85
+T102,C186,P047,3.0,2024-03-14,CREDIT CARD,Abigail Lee,harper.johnson185@email.com,2024-12-05,United Kingdom,72.0,Fiction Novel,Books,311.77,79
+T103,C167,P002,4.0,2024-03-15,Credit Card,Mason Thomas,alexander.garcia166@email.com,2024-10-31,Netherlands,49.0,Science Book,Books,34.88,500
+T104,C142,P014,5.0,2024-03-16,Credit Card,Harper Anderson,abigail.brown141@email.com,2024-09-15,Canada,41.0,Biography,Books,234.06,5
+T105,C122,P040,5.0,2024-03-17,Credit Card,Emma Hernandez,emma.miller121@email.com,2024-08-09,Netherlands,45.0,Cookbook,Books,179.69,93
+T106,C133,P040,3.0,2024-03-17,Credit Card,Mia Wilson,noah.moore132@email.com,2024-08-30,Germany,45.0,Cookbook,Books,179.69,93
+T108,C075,P006,2.0,2024-03-19,Credit Card,Evelyn Anderson,michael.garcia74@email.com,2024-05-15,Australia,65.0,Travel Guide,Books,116.11,62
+T109,C146,P006,3.0,2024-03-19,Bank Transfer,Michael Anderson,emma.davis145@email.com,2024-09-22,United States,70.0,Travel Guide,Books,116.11,62
+T110,C076,P003,2.0,2024-03-20,Credit Card,Lucas Rodriguez,sophia.miller75@email.com,2024-05-17,Netherlands,42.0,Sweater,Clothing,23.53,97
+T112,C074,P008,2.0,2024-03-22,PayPal,Noah Gonzalez,emma.jones73@email.com,2024-05-13,Italy,52.0,Cookbook,Books,299.51,85
+T113,C186,P042,1.0,2024-03-22,Credit Card,Abigail Lee,harper.johnson185@email.com,2024-12-05,United Kingdom,72.0,Sneakers,Clothing,475.08,99
+T114,C145,P015,1.0,2024-03-23,PayPal,Ethan Davis,john.miller144@email.com,2024-09-21,United States,63.0,Biography,Books,35.32,93
+T115,C007,P047,2.0,2024-03-24,PayPal,Charlotte Johnson,james.miller6@email.com,2024-01-12,Germany,23.0,Fiction Novel,Books,311.77,79
+T117,C141,P033,5.0,2024-03-25,Bank Transfer,James Miller,logan.williams140@email.com,2024-09-13,Netherlands,54.0,Shoes,Clothing,87.74,85
+T118,C168,P030,5.0,2024-03-26,PayPal,Lucas Taylor,emily.miller167@email.com,2024-11-02,France,64.0,Dress,Clothing,281.63,21
+T119,C170,P039,1.0,2024-03-27,PayPal,Lucas Williams,emma.rodriguez169@email.com,2024-11-05,United Kingdom,40.0,Candle,Home,250.89,38
+T120,C137,P027,1.0,2024-03-28,PayPal,Logan Brown,lucas.thompson136@email.com,2024-09-06,Japan,70.0,Jeans,Clothing,279.12,47
+T121,C178,P036,3.0,2024-03-28,Credit Card,Michael Wilson,isabella.taylor177@email.com,2024-11-20,United Kingdom,50.0,Keyboard,Electronics,29.96,61
+T123,C122,P038,2.0,2024-03-30,Bank Transfer,Emma Hernandez,emma.miller121@email.com,2024-08-09,Netherlands,45.0,Dress,Clothing,18.41,89
+T124,C194,P033,1.0,2024-03-30,Bank Transfer,William Lopez,emma.martinez193@email.com,2024-12-19,United States,24.0,Shoes,Clothing,87.74,85
+T125,C005,P037,5.0,2024-03-31,Credit Card,Abigail Moore,william.jones4@email.com,2024-01-08,Canada,50.0,Mouse,Electronics,56.05,75
+T126,C029,P027,3.0,2024-04-01,Bank Transfer,Harper Martinez,william.garcia28@email.com,2024-02-21,Canada,45.0,Jeans,Clothing,279.12,47
+T127,C165,P033,2.0,2024-04-02,Credit Card,Emma Hernandez,logan.brown164@email.com,2024-10-27,United States,41.0,Shoes,Clothing,87.74,85
+T128,C166,P004,3.0,2024-04-02,PayPal,Emma Johnson,abigail.jones165@email.com,2024-10-29,United States,67.0,Smartphone,Electronics,56.05,86
+T129,C083,P022,2.0,2024-04-03,PayPal,Olivia Anderson,liam.wilson82@email.com,2024-05-30,Australia,19.0,Running Shoes,Sports,100.32,61
+T130,C136,P002,2.0,2024-04-04,Bank Transfer,Abigail Lee,amelia.lee135@email.com,2024-09-04,Netherlands,63.0,Science Book,Books,34.88,500
+T131,C109,P010,1.0,2024-04-05,Credit Card,Isabella Gonzalez,noah.taylor108@email.com,2024-07-17,Spain,47.0,Picture Frame,Home,265.9,53
+T132,C065,P005,3.0,2024-04-05,Credit Card,Charlotte Jackson,lucas.jackson64@email.com,2024-04-27,United Kingdom,41.0,Running Shoes,Sports,339.29,50
+T133,C086,P010,3.0,2024-04-06,Bank Transfer,Lucas Brown,charlotte.taylor85@email.com,2024-06-04,Australia,33.0,Picture Frame,Home,265.9,53
+T134,C145,P033,5.0,2024-04-07,Credit Card,Ethan Davis,john.miller144@email.com,2024-09-21,United States,63.0,Shoes,Clothing,87.74,85
+T136,C045,P013,1.0,2024-04-08,Bank Transfer,Logan Garcia,logan.thompson44@email.com,2024-03-21,Netherlands,19.0,Laptop,Electronics,143.06,4
+T137,C132,P031,1.0,2024-04-09,Bank Transfer,Abigail Wilson,mia.taylor131@email.com,2024-08-28,Canada,61.0,Jacket,Clothing,367.72,66
+T138,C036,P047,4.0,2024-04-10,Credit Card,Ava Brown,mia.gonzalez35@email.com,2024-03-05,Italy,59.0,Fiction Novel,Books,311.77,79
+T139,C070,P036,5.0,2024-04-10,Bank Transfer,Sophia Jones,abigail.smith69@email.com,2024-05-06,Japan,53.0,Keyboard,Electronics,29.96,61
+T140,C159,P045,2.0,2024-04-11,Credit Card,Emily Moore,ethan.lee158@email.com,2024-10-16,Netherlands,48.0,Fantasy Book,Books,256.54,500
+T141,C019,P024,3.0,2024-04-12,Credit Card,Liam Rodriguez,mason.jackson18@email.com,2024-02-03,Spain,24.0,Camera,Electronics,347.36,0
+T142,C189,P015,1.0,2024-04-13,Credit Card,John Anderson,logan.jones188@email.com,2024-12-10,Spain,67.0,Biography,Books,35.32,93
+T143,C108,P029,3.0,2024-04-13,Credit Card,James White,mia.thomas107@email.com,2024-07-15,Australia,63.0,Plant Pot,Home,477.88,63
+T144,C182,P008,3.0,2024-04-14,Credit Card,James Thompson,charlotte.lee181@email.com,2024-11-27,Italy,65.0,Cookbook,Books,299.51,85
+T145,C167,P005,4.0,2024-04-15,Bank Transfer,Mason Thomas,alexander.garcia166@email.com,2024-10-31,Netherlands,49.0,Running Shoes,Sports,339.29,50
+T146,C091,P029,2.0,2024-04-16,PayPal,Olivia Moore,mason.thompson90@email.com,2024-06-14,Germany,50.0,Plant Pot,Home,477.88,63
+T147,C090,P047,1.0,2024-04-16,PayPal,William Lopez,harper.lee89@email.com,2024-06-12,Germany,21.0,Fiction Novel,Books,311.77,79
+T148,C019,P004,3.0,2024-04-17,Bank Transfer,Liam Rodriguez,mason.jackson18@email.com,2024-02-03,Spain,24.0,Smartphone,Electronics,56.05,86
+T149,C039,P012,1.0,2024-04-18,Bank Transfer,Mia Garcia,ethan.thomas38@email.com,2024-03-10,United Kingdom,33.0,Picture Frame,Home,265.9,52
+T150,C126,P045,2.0,2024-04-18,PayPal,James Moore,olivia.hernandez125@email.com,2024-08-17,France,65.0,Fantasy Book,Books,256.54,500
+T151,C195,P002,2.0,2024-04-19,PayPal,Michael Davis,michael.hernandez194@email.com,2024-12-21,Spain,74.0,Science Book,Books,34.88,500
+T152,C173,P027,2.0,2024-04-20,PayPal,Abigail Davis,william.lopez172@email.com,2024-11-11,Italy,59.0,Jeans,Clothing,279.12,47
+T153,C141,P031,1.0,2024-04-21,PayPal,James Miller,logan.williams140@email.com,2024-09-13,Netherlands,54.0,Jacket,Clothing,367.72,66
+T154,C126,P036,1.0,2024-04-21,PayPal,James Moore,olivia.hernandez125@email.com,2024-08-17,France,65.0,Keyboard,Electronics,29.96,61
+T155,C058,P036,5.0,2024-04-22,Credit Card,Logan Thomas,isabella.lopez57@email.com,2024-04-14,Spain,33.0,Keyboard,Electronics,29.96,61
+T156,C148,P026,3.0,2024-04-23,Bank Transfer,Emma Lee,sophia.martinez147@email.com,2024-09-26,Japan,52.0,Cookbook,Books,226.75,95
+T157,C200,P043,3.0,2024-04-24,CREDIT CARD,Logan Taylor,ava.thomas199@email.com,2024-12-31,Spain,25.0,Travel Guide,Books,32.2,94
+T158,C061,P027,2.0,2024-04-24,PayPal,Oliver Jones,noah.anderson60@email.com,2024-04-20,France,41.0,Jeans,Clothing,279.12,47
+T159,C127,P005,4.0,2024-04-25,PayPal,William Jackson,james.lopez126@email.com,2024-08-19,France,36.0,Running Shoes,Sports,339.29,50
+T160,C105,P020,3.0,2024-04-26,PayPal,Evelyn Wilson,oliver.gonzalez104@email.com,2024-07-09,Australia,39.0,Yoga Mat,Sports,222.43,57
+T161,C167,P011,5.0,2024-04-27,Credit Card,Mason Thomas,alexander.garcia166@email.com,2024-10-31,Netherlands,49.0,Smartphone,Electronics,273.17,100
+T163,C131,P040,2.0,2024-04-28,PayPal,Sophia Brown,liam.thomas130@email.com,2024-08-26,France,34.0,Cookbook,Books,179.69,93
+T164,C092,P038,5.0,2024-04-29,Credit Card,Lucas Smith,evelyn.white91@email.com,2024-06-15,United States,31.0,Dress,Clothing,18.41,89
+T165,C190,P006,4.0,2024-04-29,Credit Card,Evelyn Jackson,abigail.garcia189@email.com,2024-12-12,Canada,42.0,Travel Guide,Books,116.11,62
+T166,C191,P008,5.0,2024-04-30,PayPal,Sophia Williams,alexander.miller190@email.com,2024-12-14,France,41.0,Cookbook,Books,299.51,85
+T167,C113,P023,2.0,2024-05-01,Credit Card,Sophia Davis,lucas.lee112@email.com,2024-07-24,Italy,68.0,Blanket,Home,419.63,8
+T168,C153,P047,5.0,2024-05-02,Bank Transfer,James Gonzalez,oliver.anderson152@email.com,2024-10-05,Spain,40.0,Fiction Novel,Books,311.77,79
+T169,C056,P026,5.0,2024-05-02,Bank Transfer,Mason White,ava.martinez55@email.com,2024-04-10,France,36.0,Cookbook,Books,226.75,95
+T170,C161,P046,1.0,2024-05-03,Bank Transfer,Amelia Jones,lucas.white160@email.com,2024-10-20,Spain,75.0,Mirror,Home,274.29,3
+T171,C166,P043,2.0,2024-05-04,Bank Transfer,Emma Johnson,abigail.jones165@email.com,2024-10-29,United States,67.0,Travel Guide,Books,32.2,94
+T172,C117,P012,5.0,2024-05-05,PayPal,Ava Jackson,logan.johnson116@email.com,2024-07-31,Netherlands,44.0,Picture Frame,Home,265.9,52
+T174,C058,P013,3.0,2024-05-06,PayPal,Logan Thomas,isabella.lopez57@email.com,2024-04-14,Spain,33.0,Laptop,Electronics,143.06,4
+T175,C044,P040,2.0,2024-05-07,Bank Transfer,Michael Martin,evelyn.lee43@email.com,2024-03-19,Japan,66.0,Cookbook,Books,179.69,93
+T176,C173,P018,3.0,2024-05-08,Bank Transfer,Abigail Davis,william.lopez172@email.com,2024-11-11,Italy,59.0,Smartphone,Electronics,488.17,29
+T177,C160,P025,2.0,2024-05-08,Credit Card,Abigail White,amelia.thompson159@email.com,2024-10-18,Australia,71.0,Fiction Novel,Books,94.91,0
+T178,C173,P033,3.0,2024-05-09,CREDIT CARD,Abigail Davis,william.lopez172@email.com,2024-11-11,Italy,59.0,Shoes,Clothing,87.74,85
+T179,C061,P047,5.0,2024-05-10,Bank Transfer,Oliver Jones,noah.anderson60@email.com,2024-04-20,France,41.0,Fiction Novel,Books,311.77,79
+T180,C047,P040,5.0,2024-05-10,Bank Transfer,Olivia Anderson,alexander.smith46@email.com,2024-03-25,United Kingdom,65.0,Cookbook,Books,179.69,93
+T181,C149,P043,1.0,2024-05-11,Bank Transfer,Harper Smith,william.hernandez148@email.com,2024-09-28,France,50.0,Travel Guide,Books,32.2,94
+T182,C080,P012,3.0,2024-05-12,Bank Transfer,Oliver Lee,ava.hernandez79@email.com,2024-05-24,Japan,35.0,Picture Frame,Home,265.9,52
+T183,C118,P044,4.0,2024-05-13,Credit Card,Ava Smith,abigail.williams117@email.com,2024-08-02,Canada,51.0,Camera,Electronics,17.5,18
+T185,C147,P048,3.0,2024-05-14,Credit Card,Harper Brown,michael.rodriguez146@email.com,2024-09-24,Japan,48.0,Camera,Electronics,324.79,91
+T186,C020,P004,3.0,2024-05-15,Bank Transfer,William Miller,evelyn.martin19@email.com,2024-02-04,United Kingdom,69.0,Smartphone,Electronics,56.05,86
+T187,C185,P005,1.0,2024-05-16,Bank Transfer,Noah Jones,lucas.smith184@email.com,2024-12-03,Germany,59.0,Running Shoes,Sports,339.29,50
+T188,C146,P037,5.0,2024-05-16,Bank Transfer,Michael Anderson,emma.davis145@email.com,2024-09-22,United States,70.0,Mouse,Electronics,56.05,75
+T189,C047,P008,3.0,2024-05-17,Credit Card,Olivia Anderson,alexander.smith46@email.com,2024-03-25,United Kingdom,65.0,Cookbook,Books,299.51,85
+T190,C049,P042,5.0,2024-05-18,Credit Card,Logan White,john.williams48@email.com,2024-03-29,Canada,22.0,Sneakers,Clothing,475.08,99
+T191,C014,P049,1.0,2024-05-18,PayPal,Harper Wilson,charlotte.wilson13@email.com,2024-01-24,Germany,43.0,Scarf,Clothing,297.03,90
+T193,C159,P031,2.0,2024-05-20,PayPal,Emily Moore,ethan.lee158@email.com,2024-10-16,Netherlands,48.0,Jacket,Clothing,367.72,66
+T195,C117,P029,3.0,2024-05-21,Credit Card,Ava Jackson,logan.johnson116@email.com,2024-07-31,Netherlands,44.0,Plant Pot,Home,477.88,63
+T196,C054,P014,4.0,2024-05-22,Credit Card,Noah Rodriguez,olivia.davis53@email.com,2024-04-07,United Kingdom,58.0,Biography,Books,234.06,5
+T197,C118,P040,5.0,2024-05-23,PayPal,Ava Smith,abigail.williams117@email.com,2024-08-02,Canada,51.0,Cookbook,Books,179.69,93
+T199,C144,P022,5.0,2024-05-24,Credit Card,Olivia Rodriguez,emily.garcia143@email.com,2024-09-19,Canada,66.0,Running Shoes,Sports,100.32,61
+T200,C185,P011,2.0,2024-05-25,Bank Transfer,Noah Jones,lucas.smith184@email.com,2024-12-03,Germany,59.0,Smartphone,Electronics,273.17,100
+T201,C012,P023,1.0,2024-05-26,Bank Transfer,James White,mia.lopez11@email.com,2024-01-21,Australia,53.0,Blanket,Home,419.63,8
+T202,C074,P001,3.0,2025-10-01,PayPal,Noah Gonzalez,emma.jones73@email.com,2024-05-13,Italy,52.0,Speaker,Electronics,353.96,15
+T203,C016,P046,2.0,2024-05-27,PayPal,Mason Rodriguez,amelia.thomas15@email.com,2024-01-28,Italy,36.0,Mirror,Home,274.29,3
+T204,C200,P037,2.0,2024-05-28,PAYPAL,Logan Taylor,ava.thomas199@email.com,2024-12-31,Spain,25.0,Mouse,Electronics,56.05,75
+T207,C156,P046,2.0,2024-05-30,Credit Card,Noah Rodriguez,mia.moore155@email.com,2024-10-11,Italy,35.0,Mirror,Home,274.29,3
+T208,C117,P036,4.0,2024-05-31,PayPal,Ava Jackson,logan.johnson116@email.com,2024-07-31,Netherlands,44.0,Keyboard,Electronics,29.96,61
+T209,C008,P023,2.0,2024-06-01,Credit Card,John Williams,ava.davis7@email.com,2024-01-13,Canada,33.0,Blanket,Home,419.63,8
+T210,C122,P001,5.0,2024-06-01,PayPal,Emma Hernandez,emma.miller121@email.com,2024-08-09,Netherlands,45.0,Speaker,Electronics,353.96,15
+T211,C092,P040,5.0,2024-06-02,Bank Transfer,Lucas Smith,evelyn.white91@email.com,2024-06-15,United States,31.0,Cookbook,Books,179.69,93
+T212,C164,P015,4.0,2024-06-03,Bank Transfer,Mason Moore,evelyn.williams163@email.com,2024-10-25,France,63.0,Biography,Books,35.32,93
+T213,C090,P021,2.0,2024-06-04,Bank Transfer,William Lopez,harper.lee89@email.com,2024-06-12,Germany,21.0,Poetry Collection,Books,48.44,100
+T214,C136,P047,5.0,2024-06-04,PayPal,Abigail Lee,amelia.lee135@email.com,2024-09-04,Netherlands,63.0,Fiction Novel,Books,311.77,79
+T215,C186,P009,3.0,2024-06-05,Bank Transfer,Abigail Lee,harper.johnson185@email.com,2024-12-05,United Kingdom,72.0,Fantasy Book,Books,132.62,41
+T216,C060,P009,1.0,2024-06-06,Credit Card,Ethan Jones,mia.wilson59@email.com,2024-04-18,Netherlands,37.0,Fantasy Book,Books,132.62,41
+T217,C178,P010,2.0,2024-06-06,Bank Transfer,Michael Wilson,isabella.taylor177@email.com,2024-11-20,United Kingdom,50.0,Picture Frame,Home,265.9,53
+T218,C028,P026,1.0,2024-06-07,Bank Transfer,Noah Williams,sophia.jones27@email.com,2024-02-19,Germany,28.0,Cookbook,Books,226.75,95
+T219,C101,P041,2.0,2024-06-08,Bank Transfer,William Jones,william.rodriguez100@email.com,2024-07-02,United Kingdom,50.0,T-Shirt,Clothing,328.39,9
+T220,C041,P035,4.0,2024-06-09,Credit Card,James Thompson,lucas.moore40@email.com,2024-03-14,Japan,65.0,Biography,Books,54.98,46
+T222,C155,P026,3.0,2024-06-10,Credit Card,Noah Smith,liam.taylor154@email.com,2024-10-09,Japan,20.0,Cookbook,Books,226.75,95
+T223,C191,P011,3.0,2024-06-11,PayPal,Sophia Williams,alexander.miller190@email.com,2024-12-14,France,41.0,Smartphone,Electronics,273.17,100
+T224,C145,P038,2.0,2024-06-12,PayPal,Ethan Davis,john.miller144@email.com,2024-09-21,United States,63.0,Dress,Clothing,18.41,89
+T225,C161,P002,1.0,2024-06-12,Bank Transfer,Amelia Jones,lucas.white160@email.com,2024-10-20,Spain,75.0,Science Book,Books,34.88,500
+T226,C157,P007,2.0,2024-06-13,PayPal,Ethan Martinez,noah.jackson156@email.com,2024-10-13,United States,42.0,Tennis Racket,Sports,491.1,21
+T227,C141,P018,4.0,2024-06-14,Credit Card,James Miller,logan.williams140@email.com,2024-09-13,Netherlands,54.0,Smartphone,Electronics,488.17,29
+T228,C046,P027,4.0,2024-06-15,CREDIT CARD,Harper Davis,abigail.white45@email.com,2024-03-23,Italy,18.0,Jeans,Clothing,279.12,47
+T229,C035,P034,5.0,2024-06-15,PayPal,Isabella Williams,liam.lopez34@email.com,2024-03-03,Canada,47.0,Vase,Home,17.05,77
+T231,C082,P017,4.0,2024-06-17,Bank Transfer,Isabella Wilson,isabella.gonzalez81@email.com,2024-05-28,Japan,35.0,Mirror,Home,77.79,15
+T232,C115,P043,4.0,2024-06-17,Credit Card,Liam Smith,mason.white114@email.com,2024-07-28,United States,25.0,Travel Guide,Books,32.2,94
+T233,C197,P044,4.0,2024-06-18,Bank Transfer,Olivia Anderson,william.gonzalez196@email.com,2024-12-25,Italy,62.0,Camera,Electronics,17.5,18
+T234,C047,P024,2.0,2024-06-19,PayPal,Olivia Anderson,alexander.smith46@email.com,2024-03-25,United Kingdom,65.0,Camera,Electronics,347.36,0
+T235,C153,P025,4.0,2024-06-20,PAYPAL,James Gonzalez,oliver.anderson152@email.com,2024-10-05,Spain,40.0,Fiction Novel,Books,94.91,0
+T236,C194,P007,3.0,2024-06-20,Credit Card,William Lopez,emma.martinez193@email.com,2024-12-19,United States,24.0,Tennis Racket,Sports,491.1,21
+T237,C010,P006,1.0,2024-06-21,PayPal,Lucas Martin,isabella.martinez9@email.com,2024-01-17,Italy,20.0,Travel Guide,Books,116.11,62
+T238,C056,P024,4.0,2024-06-22,Credit Card,Mason White,ava.martinez55@email.com,2024-04-10,France,36.0,Camera,Electronics,347.36,0
+T239,C030,P033,1.0,2024-06-23,PayPal,Logan Martin,olivia.miller29@email.com,2024-02-23,France,74.0,Shoes,Clothing,87.74,85
+T241,C005,P029,1.0,2024-06-24,Bank Transfer,Abigail Moore,william.jones4@email.com,2024-01-08,Canada,50.0,Plant Pot,Home,477.88,63
+T242,C119,P043,2.0,2024-06-25,PayPal,Michael White,alexander.brown118@email.com,2024-08-04,Canada,38.0,Travel Guide,Books,32.2,94
+T244,C118,P026,2.0,2024-06-26,Credit Card,Ava Smith,abigail.williams117@email.com,2024-08-02,Canada,51.0,Cookbook,Books,226.75,95
+T245,C065,P028,2.0,2024-06-27,Credit Card,Charlotte Jackson,lucas.jackson64@email.com,2024-04-27,United Kingdom,41.0,Fantasy Book,Books,99.6,0
+T246,C146,P050,5.0,2024-06-28,PayPal,Michael Anderson,emma.davis145@email.com,2024-09-22,United States,70.0,Fiction Novel,Books,402.47,5987
+T247,C177,P021,4.0,2024-06-28,Credit Card,Emma Martin,oliver.thomas176@email.com,2024-11-18,United States,57.0,Poetry Collection,Books,48.44,100
+T248,C011,P049,4.0,2024-06-29,PayPal,John Moore,liam.hernandez10@email.com,2024-01-19,France,37.0,Scarf,Clothing,297.03,90
+T249,C085,P007,3.0,2024-06-30,Bank Transfer,Lucas Garcia,noah.thomas84@email.com,2024-06-03,Australia,52.0,Tennis Racket,Sports,491.1,21
+T250,C026,P017,3.0,2024-07-01,Credit Card,Emily Anderson,emma.williams25@email.com,2024-02-15,United States,57.0,Mirror,Home,77.79,15
+T251,C063,P020,4.0,2024-07-01,PayPal,Harper Rodriguez,ethan.taylor62@email.com,2024-04-23,United Kingdom,73.0,Yoga Mat,Sports,222.43,57
+T252,C086,P041,5.0,2024-07-02,Bank Transfer,Lucas Brown,charlotte.taylor85@email.com,2024-06-04,Australia,33.0,T-Shirt,Clothing,328.39,9
+T253,C059,P049,4.0,2024-07-03,Bank Transfer,Noah Lee,liam.gonzalez58@email.com,2024-04-16,Spain,20.0,Scarf,Clothing,297.03,90
+T255,C177,P022,3.0,2024-07-04,CREDIT CARD,Emma Martin,oliver.thomas176@email.com,2024-11-18,United States,57.0,Running Shoes,Sports,100.32,61
+T256,C161,P028,1.0,2024-07-05,PayPal,Amelia Jones,lucas.white160@email.com,2024-10-20,Spain,75.0,Fantasy Book,Books,99.6,0
+T257,C098,P040,3.0,2024-07-06,Bank Transfer,Mason Williams,emma.garcia97@email.com,2024-06-26,Canada,24.0,Cookbook,Books,179.69,93
+T258,C105,P049,3.0,2024-07-06,PayPal,Evelyn Wilson,oliver.gonzalez104@email.com,2024-07-09,Australia,39.0,Scarf,Clothing,297.03,90
+T259,C099,P007,2.0,2024-07-07,Credit Card,Michael Thomas,michael.miller98@email.com,2024-06-28,Japan,20.0,Tennis Racket,Sports,491.1,21
+T260,C129,P001,2.0,2024-07-08,BANK TRANSFER,Ava Thomas,oliver.wilson128@email.com,2024-08-22,Canada,52.0,Speaker,Electronics,353.96,15
+T261,C149,P032,2.0,2024-07-09,PayPal,Harper Smith,william.hernandez148@email.com,2024-09-28,France,50.0,Lamp,Home,131.39,15
+T262,C055,P013,2.0,2024-07-09,Credit Card,Michael Miller,james.rodriguez54@email.com,2024-04-09,Australia,52.0,Laptop,Electronics,143.06,4
+T264,C197,P023,4.0,2024-07-11,Credit Card,Olivia Anderson,william.gonzalez196@email.com,2024-12-25,Italy,62.0,Blanket,Home,419.63,8
+T265,C095,P019,1.0,2024-07-12,Bank Transfer,Sophia Lopez,alexander.williams94@email.com,2024-06-21,Canada,37.0,Tablet,Electronics,30.12,62
+T266,C133,P032,3.0,2024-07-12,PayPal,Mia Wilson,noah.moore132@email.com,2024-08-30,Germany,45.0,Lamp,Home,131.39,15
+T269,C181,P049,5.0,2024-07-15,Credit Card,Liam Rodriguez,noah.martin180@email.com,2024-11-26,Canada,71.0,Scarf,Clothing,297.03,90
+T270,C023,P045,5.0,2024-07-15,Credit Card,Sophia Lopez,alexander.white22@email.com,2024-02-10,Netherlands,57.0,Fantasy Book,Books,256.54,500
+T271,C053,P029,3.0,2024-07-16,PayPal,Emma Hernandez,william.miller52@email.com,2024-04-05,France,26.0,Plant Pot,Home,477.88,63
+T272,C165,P030,4.0,2024-07-17,Credit Card,Emma Hernandez,logan.brown164@email.com,2024-10-27,United States,41.0,Dress,Clothing,281.63,21
+T273,C083,P016,2.0,2024-07-17,Bank Transfer,Olivia Anderson,liam.wilson82@email.com,2024-05-30,Australia,19.0,Mirror,Home,274.91,54
+T274,C145,P040,4.0,2024-07-18,BANK TRANSFER,Ethan Davis,john.miller144@email.com,2024-09-21,United States,63.0,Cookbook,Books,179.69,93
+T275,C085,P019,3.0,2024-07-19,Bank Transfer,Lucas Garcia,noah.thomas84@email.com,2024-06-03,Australia,52.0,Tablet,Electronics,30.12,62
+T276,C078,P018,3.0,2024-07-20,Bank Transfer,Abigail Brown,olivia.rodriguez77@email.com,2024-05-21,Japan,42.0,Smartphone,Electronics,488.17,29
+T277,C110,P001,3.0,2024-07-20,PayPal,Abigail Lee,charlotte.moore109@email.com,2024-07-18,Germany,55.0,Speaker,Electronics,353.96,15
+T279,C051,P047,4.0,2024-07-22,PayPal,Abigail Hernandez,michael.jones50@email.com,2024-04-01,Germany,49.0,Fiction Novel,Books,311.77,79
+T280,C173,P050,4.0,2024-07-23,Credit Card,Abigail Davis,william.lopez172@email.com,2024-11-11,Italy,59.0,Fiction Novel,Books,402.47,5987
+T282,C190,P028,5.0,2024-07-24,CREDIT CARD,Evelyn Jackson,abigail.garcia189@email.com,2024-12-12,Canada,42.0,Fantasy Book,Books,99.6,0
+T283,C193,P049,5.0,2024-07-25,PayPal,Lucas Rodriguez,john.rodriguez192@email.com,2024-12-18,Australia,75.0,Scarf,Clothing,297.03,90
+T284,C113,P050,3.0,2024-07-26,Credit Card,Sophia Davis,lucas.lee112@email.com,2024-07-24,Italy,68.0,Fiction Novel,Books,402.47,5987
+T285,C032,P030,4.0,2024-07-26,PayPal,James White,ava.rodriguez31@email.com,2024-02-26,Germany,67.0,Dress,Clothing,281.63,21
+T286,C034,P038,3.0,2024-07-27,Bank Transfer,Abigail Davis,isabella.hernandez33@email.com,2024-03-01,Germany,48.0,Dress,Clothing,18.41,89
+T287,C092,P004,1.0,2024-07-28,Bank Transfer,Lucas Smith,evelyn.white91@email.com,2024-06-15,United States,31.0,Smartphone,Electronics,56.05,86
+T288,C095,P001,5.0,2024-07-28,Credit Card,Sophia Lopez,alexander.williams94@email.com,2024-06-21,Canada,37.0,Speaker,Electronics,353.96,15
+T289,C072,P008,3.0,2024-07-29,PayPal,Abigail Wilson,emily.williams71@email.com,2024-05-10,Italy,57.0,Cookbook,Books,299.51,85
+T290,C039,P029,3.0,2024-07-30,BANK TRANSFER,Mia Garcia,ethan.thomas38@email.com,2024-03-10,United Kingdom,33.0,Plant Pot,Home,477.88,63
+T291,C154,P039,1.0,2024-07-31,PayPal,Emma Garcia,isabella.thomas153@email.com,2024-10-07,Australia,50.0,Candle,Home,250.89,38
+T292,C162,P003,2.0,2024-07-31,PayPal,James Martinez,harper.smith161@email.com,2024-10-22,Australia,20.0,Sweater,Clothing,23.53,97
+T293,C182,P032,4.0,2024-08-01,Credit Card,James Thompson,charlotte.lee181@email.com,2024-11-27,Italy,65.0,Lamp,Home,131.39,15
+T294,C118,P010,2.0,2024-08-02,Bank Transfer,Ava Smith,abigail.williams117@email.com,2024-08-02,Canada,51.0,Picture Frame,Home,265.9,53
+T296,C123,P019,3.0,2024-08-03,Credit Card,Michael Taylor,michael.davis122@email.com,2024-08-11,Germany,64.0,Tablet,Electronics,30.12,62
+T297,C050,P046,1.0,2024-08-04,Bank Transfer,Harper Davis,emma.brown49@email.com,2024-03-30,Australia,54.0,Mirror,Home,274.29,3
+T298,C012,P034,1.0,2024-08-05,Bank Transfer,James White,mia.lopez11@email.com,2024-01-21,Australia,53.0,Vase,Home,17.05,77
+T299,C193,P033,4.0,2024-08-05,PayPal,Lucas Rodriguez,john.rodriguez192@email.com,2024-12-18,Australia,75.0,Shoes,Clothing,87.74,85
+T301,C133,P028,4.0,2024-08-07,PayPal,Mia Wilson,noah.moore132@email.com,2024-08-30,Germany,45.0,Fantasy Book,Books,99.6,0
+T302,C057,P032,2.0,2024-08-08,PayPal,Liam Miller,oliver.hernandez56@email.com,2024-04-12,United Kingdom,65.0,Lamp,Home,131.39,15
+T303,C145,P050,4.0,2024-08-08,PayPal,Ethan Davis,john.miller144@email.com,2024-09-21,United States,63.0,Fiction Novel,Books,402.47,5987
+T304,C112,P007,1.0,2024-08-09,Bank Transfer,Lucas Anderson,amelia.martin111@email.com,2024-07-22,Germany,62.0,Tennis Racket,Sports,491.1,21
+T305,C047,P029,1.0,2024-08-10,Credit Card,Olivia Anderson,alexander.smith46@email.com,2024-03-25,United Kingdom,65.0,Plant Pot,Home,477.88,63
+T306,C151,P008,5.0,2024-08-11,PayPal,Olivia Wilson,james.gonzalez150@email.com,2024-10-02,Germany,38.0,Cookbook,Books,299.51,85
+T307,C085,P001,5.0,2024-08-11,Credit Card,Lucas Garcia,noah.thomas84@email.com,2024-06-03,Australia,52.0,Speaker,Electronics,353.96,15
+T308,C142,P003,3.0,2024-08-12,Credit Card,Harper Anderson,abigail.brown141@email.com,2024-09-15,Canada,41.0,Sweater,Clothing,23.53,97
+T309,C066,P024,2.0,2024-08-13,Bank Transfer,Noah Lopez,harper.martin65@email.com,2024-04-29,Netherlands,69.0,Camera,Electronics,347.36,0
+T310,C075,P023,4.0,2024-08-14,Credit Card,Evelyn Anderson,michael.garcia74@email.com,2024-05-15,Australia,65.0,Blanket,Home,419.63,8
+T311,C179,P008,3.0,2024-08-14,Credit Card,Abigail Jackson,liam.moore178@email.com,2024-11-22,United Kingdom,26.0,Cookbook,Books,299.51,85
+T313,C166,P037,4.0,2024-08-16,PayPal,Emma Johnson,abigail.jones165@email.com,2024-10-29,United States,67.0,Mouse,Electronics,56.05,75
+T315,C038,P033,4.0,2024-08-17,Bank Transfer,Ethan Lee,charlotte.anderson37@email.com,2024-03-08,Canada,24.0,Shoes,Clothing,87.74,85
+T317,C098,P047,3.0,2024-08-19,Credit Card,Mason Williams,emma.garcia97@email.com,2024-06-26,Canada,24.0,Fiction Novel,Books,311.77,79
+T318,C082,P008,4.0,2024-08-19,PayPal,Isabella Wilson,isabella.gonzalez81@email.com,2024-05-28,Japan,35.0,Cookbook,Books,299.51,85
+T319,C030,P034,1.0,2024-08-20,Credit Card,Logan Martin,olivia.miller29@email.com,2024-02-23,France,74.0,Vase,Home,17.05,77
+T320,C079,P035,1.0,2024-08-21,Bank Transfer,Abigail Moore,james.martinez78@email.com,2024-05-23,United States,46.0,Biography,Books,54.98,46
+T321,C091,P032,4.0,2024-08-22,Credit Card,Olivia Moore,mason.thompson90@email.com,2024-06-14,Germany,50.0,Lamp,Home,131.39,15
+T322,C179,P024,4.0,2024-08-22,PAYPAL,Abigail Jackson,liam.moore178@email.com,2024-11-22,United Kingdom,26.0,Camera,Electronics,347.36,0
+T323,C191,P014,4.0,2024-08-23,PayPal,Sophia Williams,alexander.miller190@email.com,2024-12-14,France,41.0,Biography,Books,234.06,5
+T324,C052,P032,1.0,2024-08-24,Bank Transfer,Emma Davis,sophia.garcia51@email.com,2024-04-03,United States,72.0,Lamp,Home,131.39,15
+T325,C166,P046,1.0,2024-08-24,PayPal,Emma Johnson,abigail.jones165@email.com,2024-10-29,United States,67.0,Mirror,Home,274.29,3
+T326,C079,P043,4.0,2024-08-25,Credit Card,Abigail Moore,james.martinez78@email.com,2024-05-23,United States,46.0,Travel Guide,Books,32.2,94
+T327,C030,P016,2.0,2024-08-26,PayPal,Logan Martin,olivia.miller29@email.com,2024-02-23,France,74.0,Mirror,Home,274.91,54
+T328,C106,P004,5.0,2024-08-27,Bank Transfer,James Moore,isabella.wilson105@email.com,2024-07-11,Italy,72.0,Smartphone,Electronics,56.05,86
+T329,C051,P037,2.0,2024-08-27,PayPal,Abigail Hernandez,michael.jones50@email.com,2024-04-01,Germany,49.0,Mouse,Electronics,56.05,75
+T330,C081,P021,3.0,2024-08-28,PayPal,Liam Brown,oliver.lopez80@email.com,2024-05-26,Canada,63.0,Poetry Collection,Books,48.44,100
+T331,C133,P014,5.0,2024-08-29,PayPal,Mia Wilson,noah.moore132@email.com,2024-08-30,Germany,45.0,Biography,Books,234.06,5
+T332,C029,P031,1.0,2024-08-30,Bank Transfer,Harper Martinez,william.garcia28@email.com,2024-02-21,Canada,45.0,Jacket,Clothing,367.72,66
+T333,C132,P048,5.0,2024-08-30,PayPal,Abigail Wilson,mia.taylor131@email.com,2024-08-28,Canada,61.0,Camera,Electronics,324.79,91
+T334,C138,P018,2.0,2024-08-31,PayPal,Emma Gonzalez,harper.white137@email.com,2024-09-08,Italy,23.0,Smartphone,Electronics,488.17,29
+T335,C184,P007,2.0,2024-09-01,Credit Card,Ava Rodriguez,amelia.white183@email.com,2024-12-01,United States,46.0,Tennis Racket,Sports,491.1,21
+T336,C145,P010,3.0,2024-09-02,Bank Transfer,Ethan Davis,john.miller144@email.com,2024-09-21,United States,63.0,Picture Frame,Home,265.9,53
+T337,C074,P007,5.0,2024-09-02,PayPal,Noah Gonzalez,emma.jones73@email.com,2024-05-13,Italy,52.0,Tennis Racket,Sports,491.1,21
+T338,C017,P033,1.0,2024-09-03,Bank Transfer,John Garcia,lucas.taylor16@email.com,2024-01-30,United Kingdom,37.0,Shoes,Clothing,87.74,85
+T339,C084,P023,1.0,2024-09-04,PayPal,John Rodriguez,mia.anderson83@email.com,2024-06-01,United States,71.0,Blanket,Home,419.63,8
+T340,C069,P021,4.0,2024-09-04,PayPal,Michael Johnson,logan.white68@email.com,2024-05-04,Canada,25.0,Poetry Collection,Books,48.44,100
+T341,C034,P019,1.0,2024-09-05,PayPal,Abigail Davis,isabella.hernandez33@email.com,2024-03-01,Germany,48.0,Tablet,Electronics,30.12,62
+T343,C053,P019,3.0,2024-09-07,Credit Card,Emma Hernandez,william.miller52@email.com,2024-04-05,France,26.0,Tablet,Electronics,30.12,62
+T344,C194,P036,1.0,2024-09-07,CREDIT CARD,William Lopez,emma.martinez193@email.com,2024-12-19,United States,24.0,Keyboard,Electronics,29.96,61
+T345,C126,P029,1.0,2024-09-08,Bank Transfer,James Moore,olivia.hernandez125@email.com,2024-08-17,France,65.0,Plant Pot,Home,477.88,63
+T346,C043,P018,4.0,2024-09-09,Bank Transfer,Abigail Lee,mason.martin42@email.com,2024-03-18,Netherlands,69.0,Smartphone,Electronics,488.17,29
+T347,C115,P002,1.0,2024-09-10,Credit Card,Liam Smith,mason.white114@email.com,2024-07-28,United States,25.0,Science Book,Books,34.88,500
+T349,C151,P047,4.0,2024-09-11,PayPal,Olivia Wilson,james.gonzalez150@email.com,2024-10-02,Germany,38.0,Fiction Novel,Books,311.77,79
+T350,C183,P005,1.0,2024-09-12,PayPal,Alexander Hernandez,ethan.thompson182@email.com,2024-11-29,United States,56.0,Running Shoes,Sports,339.29,50
+T351,C080,P020,2.0,2024-09-13,PayPal,Oliver Lee,ava.hernandez79@email.com,2024-05-24,Japan,35.0,Yoga Mat,Sports,222.43,57
+T352,C095,P011,2.0,2024-09-13,Credit Card,Sophia Lopez,alexander.williams94@email.com,2024-06-21,Canada,37.0,Smartphone,Electronics,273.17,100
+T353,C118,P042,4.0,2024-09-14,Bank Transfer,Ava Smith,abigail.williams117@email.com,2024-08-02,Canada,51.0,Sneakers,Clothing,475.08,99
+T354,C144,P002,1.0,2024-09-15,Credit Card,Olivia Rodriguez,emily.garcia143@email.com,2024-09-19,Canada,66.0,Science Book,Books,34.88,500
+T355,C008,P003,2.0,2024-09-15,Bank Transfer,John Williams,ava.davis7@email.com,2024-01-13,Canada,33.0,Sweater,Clothing,23.53,97
+T356,C132,P023,1.0,2024-09-16,PayPal,Abigail Wilson,mia.taylor131@email.com,2024-08-28,Canada,61.0,Blanket,Home,419.63,8
+T357,C104,P012,1.0,2024-09-17,Credit Card,Oliver Taylor,ava.lopez103@email.com,2024-07-07,Canada,68.0,Picture Frame,Home,265.9,52
+T358,C132,P020,1.0,2024-09-18,Bank Transfer,Abigail Wilson,mia.taylor131@email.com,2024-08-28,Canada,61.0,Yoga Mat,Sports,222.43,57
+T359,C184,P005,5.0,2024-09-18,Bank Transfer,Ava Rodriguez,amelia.white183@email.com,2024-12-01,United States,46.0,Running Shoes,Sports,339.29,50
+T360,C025,P037,1.0,2024-09-19,PayPal,Oliver Johnson,john.johnson24@email.com,2024-02-14,Japan,35.0,Mouse,Electronics,56.05,75
+T361,C195,P038,5.0,2025-07-02,Credit Card,Michael Davis,michael.hernandez194@email.com,2024-12-21,Spain,74.0,Dress,Clothing,18.41,89
+T362,C096,P030,2.0,2024-09-21,Credit Card,Isabella Davis,emily.brown95@email.com,2024-06-23,Netherlands,73.0,Dress,Clothing,281.63,21
+T363,C195,P009,2.0,2024-09-21,Credit Card,Michael Davis,michael.hernandez194@email.com,2024-12-21,Spain,74.0,Fantasy Book,Books,132.62,41
+T364,C155,P034,2.0,2024-09-22,PayPal,Noah Smith,liam.taylor154@email.com,2024-10-09,Japan,20.0,Vase,Home,17.05,77
+T365,C093,P044,2.0,2024-09-23,Credit Card,Evelyn Hernandez,logan.smith92@email.com,2024-06-17,Italy,38.0,Camera,Electronics,17.5,18
+T366,C160,P035,2.0,2024-09-23,PayPal,Abigail White,amelia.thompson159@email.com,2024-10-18,Australia,71.0,Biography,Books,54.98,46
+T367,C178,P022,2.0,2024-09-24,PayPal,Michael Wilson,isabella.taylor177@email.com,2024-11-20,United Kingdom,50.0,Running Shoes,Sports,100.32,61
+T368,C061,P044,2.0,2024-09-25,PayPal,Oliver Jones,noah.anderson60@email.com,2024-04-20,France,41.0,Camera,Electronics,17.5,18
+T369,C122,P024,2.0,2024-09-26,Bank Transfer,Emma Hernandez,emma.miller121@email.com,2024-08-09,Netherlands,45.0,Camera,Electronics,347.36,0
+T370,C051,P017,4.0,2024-09-26,Credit Card,Abigail Hernandez,michael.jones50@email.com,2024-04-01,Germany,49.0,Mirror,Home,77.79,15
+T371,C147,P010,1.0,2024-09-27,Credit Card,Harper Brown,michael.rodriguez146@email.com,2024-09-24,Japan,48.0,Picture Frame,Home,265.9,53
+T372,C021,P030,3.0,2024-09-28,PayPal,Liam Brown,logan.lee20@email.com,2024-02-06,Italy,58.0,Dress,Clothing,281.63,21
+T373,C005,P046,5.0,2024-09-29,PayPal,Abigail Moore,william.jones4@email.com,2024-01-08,Canada,50.0,Mirror,Home,274.29,3
+T374,C092,P023,3.0,2024-09-29,Credit Card,Lucas Smith,evelyn.white91@email.com,2024-06-15,United States,31.0,Blanket,Home,419.63,8
+T375,C170,P032,3.0,2024-09-30,PayPal,Lucas Williams,emma.rodriguez169@email.com,2024-11-05,United Kingdom,40.0,Lamp,Home,131.39,15
+T376,C061,P017,1.0,2024-10-01,Credit Card,Oliver Jones,noah.anderson60@email.com,2024-04-20,France,41.0,Mirror,Home,77.79,15
+T377,C022,P050,1.0,2024-10-02,Bank Transfer,Michael Gonzalez,abigail.thompson21@email.com,2024-02-08,United States,50.0,Fiction Novel,Books,402.47,5987
+T378,C149,P017,1.0,2024-10-02,PayPal,Harper Smith,william.hernandez148@email.com,2024-09-28,France,50.0,Mirror,Home,77.79,15
+T379,C070,P014,2.0,2024-10-03,Credit Card,Sophia Jones,abigail.smith69@email.com,2024-05-06,Japan,53.0,Biography,Books,234.06,5
+T381,C133,P040,2.0,2024-10-04,Credit Card,Mia Wilson,noah.moore132@email.com,2024-08-30,Germany,45.0,Cookbook,Books,179.69,93
+T382,C012,P002,4.0,2024-10-05,Credit Card,James White,mia.lopez11@email.com,2024-01-21,Australia,53.0,Science Book,Books,34.88,500
+T383,C090,P045,4.0,2024-10-06,PayPal,William Lopez,harper.lee89@email.com,2024-06-12,Germany,21.0,Fantasy Book,Books,256.54,500
+T384,C046,P025,3.0,2024-10-07,Bank Transfer,Harper Davis,abigail.white45@email.com,2024-03-23,Italy,18.0,Fiction Novel,Books,94.91,0
+T385,C034,P039,3.0,2024-10-07,Credit Card,Abigail Davis,isabella.hernandez33@email.com,2024-03-01,Germany,48.0,Candle,Home,250.89,38
+T386,C177,P009,4.0,2024-10-08,Credit Card,Emma Martin,oliver.thomas176@email.com,2024-11-18,United States,57.0,Fantasy Book,Books,132.62,41
+T387,C078,P022,4.0,2024-10-09,Credit Card,Abigail Brown,olivia.rodriguez77@email.com,2024-05-21,Japan,42.0,Running Shoes,Sports,100.32,61
+T388,C045,P043,2.0,2024-10-10,Bank Transfer,Logan Garcia,logan.thompson44@email.com,2024-03-21,Netherlands,19.0,Travel Guide,Books,32.2,94
+T389,C155,P046,2.0,2024-10-10,Bank Transfer,Noah Smith,liam.taylor154@email.com,2024-10-09,Japan,20.0,Mirror,Home,274.29,3
+T390,C073,P004,3.0,2024-10-11,PAYPAL,Evelyn Williams,john.brown72@email.com,2024-05-12,United Kingdom,37.0,Smartphone,Electronics,56.05,86
+T391,C026,P026,1.0,2024-10-12,Bank Transfer,Emily Anderson,emma.williams25@email.com,2024-02-15,United States,57.0,Cookbook,Books,226.75,95
+T392,C047,P029,4.0,2024-10-13,PayPal,Olivia Anderson,alexander.smith46@email.com,2024-03-25,United Kingdom,65.0,Plant Pot,Home,477.88,63
+T393,C121,P045,2.0,2024-10-13,PayPal,Ava Williams,john.garcia120@email.com,2024-08-08,Netherlands,50.0,Fantasy Book,Books,256.54,500
+T394,C056,P034,3.0,2024-10-14,Bank Transfer,Mason White,ava.martinez55@email.com,2024-04-10,France,36.0,Vase,Home,17.05,77
+T395,C094,P023,2.0,2024-10-15,PayPal,Amelia Smith,abigail.johnson93@email.com,2024-06-19,Netherlands,65.0,Blanket,Home,419.63,8
+T396,C107,P037,4.0,2024-10-15,Bank Transfer,Emily White,liam.anderson106@email.com,2024-07-13,Germany,39.0,Mouse,Electronics,56.05,75
+T397,C063,P011,4.0,2024-10-16,PayPal,Harper Rodriguez,ethan.taylor62@email.com,2024-04-23,United Kingdom,73.0,Smartphone,Electronics,273.17,100
+T398,C048,P006,5.0,2024-10-17,Bank Transfer,Noah Rodriguez,emily.johnson47@email.com,2024-03-27,France,29.0,Travel Guide,Books,116.11,62
+T399,C061,P018,1.0,2024-10-18,Bank Transfer,Oliver Jones,noah.anderson60@email.com,2024-04-20,France,41.0,Smartphone,Electronics,488.17,29
+T400,C081,P021,5.0,2024-10-18,PayPal,Liam Brown,oliver.lopez80@email.com,2024-05-26,Canada,63.0,Poetry Collection,Books,48.44,100
+T401,C026,P042,3.0,2024-10-19,Credit Card,Emily Anderson,emma.williams25@email.com,2024-02-15,United States,57.0,Sneakers,Clothing,475.08,99
+T402,C036,P036,2.0,2024-10-20,PayPal,Ava Brown,mia.gonzalez35@email.com,2024-03-05,Italy,59.0,Keyboard,Electronics,29.96,61
+T404,C008,P038,4.0,2024-10-21,Credit Card,John Williams,ava.davis7@email.com,2024-01-13,Canada,33.0,Dress,Clothing,18.41,89
+T405,C113,P034,5.0,2024-10-22,PayPal,Sophia Davis,lucas.lee112@email.com,2024-07-24,Italy,68.0,Vase,Home,17.05,77
+T407,C180,P037,5.0,2024-10-23,PayPal,Mason Taylor,mia.jackson179@email.com,2024-11-24,Spain,60.0,Mouse,Electronics,56.05,75
+T408,C047,P025,3.0,2024-10-24,Credit Card,Olivia Anderson,alexander.smith46@email.com,2024-03-25,United Kingdom,65.0,Fiction Novel,Books,94.91,0
+T409,C127,P038,4.0,2024-10-25,Bank Transfer,William Jackson,james.lopez126@email.com,2024-08-19,France,36.0,Dress,Clothing,18.41,89
+T410,C056,P012,2.0,2024-10-26,PayPal,Mason White,ava.martinez55@email.com,2024-04-10,France,36.0,Picture Frame,Home,265.9,52
+T411,C014,P023,2.0,2024-10-26,PayPal,Harper Wilson,charlotte.wilson13@email.com,2024-01-24,Germany,43.0,Blanket,Home,419.63,8
+T412,C028,P042,3.0,2024-10-27,PayPal,Noah Williams,sophia.jones27@email.com,2024-02-19,Germany,28.0,Sneakers,Clothing,475.08,99
+T413,C078,P022,5.0,2024-10-28,PayPal,Abigail Brown,olivia.rodriguez77@email.com,2024-05-21,Japan,42.0,Running Shoes,Sports,100.32,61
+T414,C130,P021,1.0,2024-10-29,PayPal,Charlotte Miller,isabella.anderson129@email.com,2024-08-24,Canada,66.0,Poetry Collection,Books,48.44,100
+T415,C109,P027,3.0,2024-10-29,Bank Transfer,Isabella Gonzalez,noah.taylor108@email.com,2024-07-17,Spain,47.0,Jeans,Clothing,279.12,47
+T416,C154,P031,3.0,2024-10-30,Bank Transfer,Emma Garcia,isabella.thomas153@email.com,2024-10-07,Australia,50.0,Jacket,Clothing,367.72,66
+T417,C014,P006,4.0,2024-10-31,PayPal,Harper Wilson,charlotte.wilson13@email.com,2024-01-24,Germany,43.0,Travel Guide,Books,116.11,62
+T418,C187,P027,2.0,2024-11-01,Credit Card,Isabella Anderson,mason.williams186@email.com,2024-12-07,Italy,43.0,Jeans,Clothing,279.12,47
+T419,C056,P040,3.0,2024-11-01,Bank Transfer,Mason White,ava.martinez55@email.com,2024-04-10,France,36.0,Cookbook,Books,179.69,93
+T420,C115,P034,3.0,2024-11-02,Credit Card,Liam Smith,mason.white114@email.com,2024-07-28,United States,25.0,Vase,Home,17.05,77
+T421,C007,P012,5.0,2024-11-03,Bank Transfer,Charlotte Johnson,james.miller6@email.com,2024-01-12,Germany,23.0,Picture Frame,Home,265.9,52
+T425,C107,P045,1.0,2024-11-06,Bank Transfer,Emily White,liam.anderson106@email.com,2024-07-13,Germany,39.0,Fantasy Book,Books,256.54,500
+T426,C018,P017,5.0,2024-11-06,PayPal,Alexander Wilson,harper.moore17@email.com,2024-02-01,Australia,49.0,Mirror,Home,77.79,15
+T427,C038,P026,2.0,2024-11-07,PayPal,Ethan Lee,charlotte.anderson37@email.com,2024-03-08,Canada,24.0,Cookbook,Books,226.75,95
+T428,C115,P021,5.0,2024-11-08,PAYPAL,Liam Smith,mason.white114@email.com,2024-07-28,United States,25.0,Poetry Collection,Books,48.44,100
+T429,C015,P028,4.0,2024-11-09,PayPal,Ava Anderson,ethan.anderson14@email.com,2024-01-26,Spain,20.0,Fantasy Book,Books,99.6,0
+T431,C119,P002,4.0,2024-11-10,PayPal,Michael White,alexander.brown118@email.com,2024-08-04,Canada,38.0,Science Book,Books,34.88,500
+T433,C039,P001,4.0,2024-11-11,Credit Card,Mia Garcia,ethan.thomas38@email.com,2024-03-10,United Kingdom,33.0,Speaker,Electronics,353.96,15
+T434,C185,P036,4.0,2024-11-12,PayPal,Noah Jones,lucas.smith184@email.com,2024-12-03,Germany,59.0,Keyboard,Electronics,29.96,61
+T435,C017,P026,4.0,2024-11-13,Credit Card,John Garcia,lucas.taylor16@email.com,2024-01-30,United Kingdom,37.0,Cookbook,Books,226.75,95
+T436,C086,P029,2.0,2024-11-14,Bank Transfer,Lucas Brown,charlotte.taylor85@email.com,2024-06-04,Australia,33.0,Plant Pot,Home,477.88,63
+T437,C126,P021,1.0,2024-11-14,PayPal,James Moore,olivia.hernandez125@email.com,2024-08-17,France,65.0,Poetry Collection,Books,48.44,100
+T438,C044,P011,3.0,2024-11-15,Credit Card,Michael Martin,evelyn.lee43@email.com,2024-03-19,Japan,66.0,Smartphone,Electronics,273.17,100
+T439,C025,P040,1.0,2024-11-16,PayPal,Oliver Johnson,john.johnson24@email.com,2024-02-14,Japan,35.0,Cookbook,Books,179.69,93
+T440,C145,P011,4.0,2024-11-17,PayPal,Ethan Davis,john.miller144@email.com,2024-09-21,United States,63.0,Smartphone,Electronics,273.17,100
+T441,C013,P036,2.0,2024-11-17,PayPal,Logan White,noah.gonzalez12@email.com,2024-01-23,Australia,36.0,Keyboard,Electronics,29.96,61
+T442,C025,P049,5.0,2024-11-18,Credit Card,Oliver Johnson,john.johnson24@email.com,2024-02-14,Japan,35.0,Scarf,Clothing,297.03,90
+T443,C068,P039,2.0,2024-11-19,Bank Transfer,Lucas Thomas,evelyn.thompson67@email.com,2024-05-02,Australia,66.0,Candle,Home,250.89,38
+T444,C138,P040,4.0,2024-11-20,Bank Transfer,Emma Gonzalez,harper.white137@email.com,2024-09-08,Italy,23.0,Cookbook,Books,179.69,93
+T445,C067,P035,2.0,2025-04-02,Credit Card,Ava Jones,mason.lee66@email.com,2024-05-01,France,28.0,Biography,Books,54.98,46
+T446,C109,P034,2.0,2024-11-21,PayPal,Isabella Gonzalez,noah.taylor108@email.com,2024-07-17,Spain,47.0,Vase,Home,17.05,77
+T447,C146,P047,4.0,2024-11-22,Credit Card,Michael Anderson,emma.davis145@email.com,2024-09-22,United States,70.0,Fiction Novel,Books,311.77,79
+T450,C034,P005,3.0,2024-11-24,PayPal,Abigail Davis,isabella.hernandez33@email.com,2024-03-01,Germany,48.0,Running Shoes,Sports,339.29,50
+T452,C008,P036,5.0,2024-11-25,PayPal,John Williams,ava.davis7@email.com,2024-01-13,Canada,33.0,Keyboard,Electronics,29.96,61
+T453,C168,P047,4.0,2024-11-26,Credit Card,Lucas Taylor,emily.miller167@email.com,2024-11-02,France,64.0,Fiction Novel,Books,311.77,79
+T454,C113,P020,3.0,2024-11-27,Bank Transfer,Sophia Davis,lucas.lee112@email.com,2024-07-24,Italy,68.0,Yoga Mat,Sports,222.43,57
+T455,C083,P019,5.0,2024-11-28,Credit Card,Olivia Anderson,liam.wilson82@email.com,2024-05-30,Australia,19.0,Tablet,Electronics,30.12,62
+T456,C042,P035,2.0,2024-11-28,Credit Card,Oliver White,harper.jackson41@email.com,2024-03-16,United Kingdom,74.0,Biography,Books,54.98,46
+T458,C101,P017,1.0,2024-11-30,PayPal,William Jones,william.rodriguez100@email.com,2024-07-02,United Kingdom,50.0,Mirror,Home,77.79,15
+T460,C180,P043,2.0,2024-12-01,Credit Card,Mason Taylor,mia.jackson179@email.com,2024-11-24,Spain,60.0,Travel Guide,Books,32.2,94
+T461,C026,P034,4.0,2024-12-02,Bank Transfer,Emily Anderson,emma.williams25@email.com,2024-02-15,United States,57.0,Vase,Home,17.05,77
+T462,C064,P009,2.0,2024-12-03,PayPal,Emily Jackson,amelia.moore63@email.com,2024-04-25,Netherlands,50.0,Fantasy Book,Books,132.62,41
+T463,C187,P026,4.0,2024-12-03,Credit Card,Isabella Anderson,mason.williams186@email.com,2024-12-07,Italy,43.0,Cookbook,Books,226.75,95
+T464,C184,P002,2.0,2024-12-04,Bank Transfer,Ava Rodriguez,amelia.white183@email.com,2024-12-01,United States,46.0,Science Book,Books,34.88,500
+T465,C059,P009,5.0,2024-12-05,PayPal,Noah Lee,liam.gonzalez58@email.com,2024-04-16,Spain,20.0,Fantasy Book,Books,132.62,41
+T466,C109,P009,5.0,2024-12-06,PayPal,Isabella Gonzalez,noah.taylor108@email.com,2024-07-17,Spain,47.0,Fantasy Book,Books,132.62,41
+T467,C198,P040,5.0,2024-12-06,Bank Transfer,Harper White,olivia.wilson197@email.com,2024-12-27,France,37.0,Cookbook,Books,179.69,93
+T468,C121,P017,1.0,2024-12-07,Bank Transfer,Ava Williams,john.garcia120@email.com,2024-08-08,Netherlands,50.0,Mirror,Home,77.79,15
+T470,C181,P025,5.0,2024-12-09,BANK TRANSFER,Liam Rodriguez,noah.martin180@email.com,2024-11-26,Canada,71.0,Fiction Novel,Books,94.91,0
+T472,C021,P040,4.0,2024-12-10,Bank Transfer,Liam Brown,logan.lee20@email.com,2024-02-06,Italy,58.0,Cookbook,Books,179.69,93
+T473,C198,P042,2.0,2024-12-11,PayPal,Harper White,olivia.wilson197@email.com,2024-12-27,France,37.0,Sneakers,Clothing,475.08,99
+T474,C070,P025,1.0,2024-12-11,PayPal,Sophia Jones,abigail.smith69@email.com,2024-05-06,Japan,53.0,Fiction Novel,Books,94.91,0
+T475,C112,P039,3.0,2024-12-12,Credit Card,Lucas Anderson,amelia.martin111@email.com,2024-07-22,Germany,62.0,Candle,Home,250.89,38
+T477,C094,P003,1.0,2024-12-14,PayPal,Amelia Smith,abigail.johnson93@email.com,2024-06-19,Netherlands,65.0,Sweater,Clothing,23.53,97
+T478,C075,P050,4.0,2024-12-14,BANK TRANSFER,Evelyn Anderson,michael.garcia74@email.com,2024-05-15,Australia,65.0,Fiction Novel,Books,402.47,5987
+T479,C190,P037,2.0,2024-12-15,PayPal,Evelyn Jackson,abigail.garcia189@email.com,2024-12-12,Canada,42.0,Mouse,Electronics,56.05,75
+T480,C062,P044,3.0,2024-12-16,Credit Card,Ava Moore,charlotte.thomas61@email.com,2024-04-21,Spain,71.0,Camera,Electronics,17.5,18
+T481,C094,P044,5.0,2024-12-17,Bank Transfer,Amelia Smith,abigail.johnson93@email.com,2024-06-19,Netherlands,65.0,Camera,Electronics,17.5,18
+T482,C095,P030,2.0,2024-12-17,Bank Transfer,Sophia Lopez,alexander.williams94@email.com,2024-06-21,Canada,37.0,Dress,Clothing,281.63,21
+T484,C055,P034,4.0,2024-12-19,Bank Transfer,Michael Miller,james.rodriguez54@email.com,2024-04-09,Australia,52.0,Vase,Home,17.05,77
+T485,C137,P012,4.0,2024-12-20,Bank Transfer,Logan Brown,lucas.thompson136@email.com,2024-09-06,Japan,70.0,Picture Frame,Home,265.9,52
+T486,C131,P019,5.0,2024-12-20,Credit Card,Sophia Brown,liam.thomas130@email.com,2024-08-26,France,34.0,Tablet,Electronics,30.12,62
+T487,C031,P037,3.0,2024-12-21,Bank Transfer,Mia Jackson,james.davis30@email.com,2024-02-25,Japan,42.0,Mouse,Electronics,56.05,75
+T488,C040,P044,2.0,2024-12-22,Credit Card,Mia Lopez,amelia.taylor39@email.com,2024-03-12,France,43.0,Camera,Electronics,17.5,18
+T489,C036,P049,3.0,2024-12-22,Credit Card,Ava Brown,mia.gonzalez35@email.com,2024-03-05,Italy,59.0,Scarf,Clothing,297.03,90
+T493,C075,P047,4.0,2024-12-25,Bank Transfer,Evelyn Anderson,michael.garcia74@email.com,2024-05-15,Australia,65.0,Fiction Novel,Books,311.77,79
+T495,C079,P016,1.0,2024-12-27,Bank Transfer,Abigail Moore,james.martinez78@email.com,2024-05-23,United States,46.0,Mirror,Home,274.91,54
+T497,C118,P019,4.0,2024-12-28,Credit Card,Ava Smith,abigail.williams117@email.com,2024-08-02,Canada,51.0,Tablet,Electronics,30.12,62
+T498,C113,P008,3.0,2024-12-29,Bank Transfer,Sophia Davis,lucas.lee112@email.com,2024-07-24,Italy,68.0,Cookbook,Books,299.51,85
+T499,C094,P031,4.0,2024-12-30,Credit Card,Amelia Smith,abigail.johnson93@email.com,2024-06-19,Netherlands,65.0,Jacket,Clothing,367.72,66
+T500,C179,P021,1.0,2024-12-31,PayPal,Abigail Jackson,liam.moore178@email.com,2024-11-22,United Kingdom,26.0,Poetry Collection,Books,48.44,100
+T152,C173,P027,2.0,2024-04-20,PAYPAL,Abigail Davis,william.lopez172@email.com,2024-11-11,Italy,59.0,Jeans,Clothing,279.12,47
